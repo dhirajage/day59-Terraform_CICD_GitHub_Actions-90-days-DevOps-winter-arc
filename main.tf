@@ -11,5 +11,5 @@ terraform {
 
 resource "local_file" "ci_demo" {
   content  = "Terraform CI/CD pipeline validation test"
-  filename          = "${path.module}/output.txt"
+  filename = "${path.module}/output.txt"
 }
